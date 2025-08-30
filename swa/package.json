@@ -1,0 +1,17 @@
+{
+  "name": "swa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "browserify ./src/index.js -o ./dist/assets/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@azure/msal-browser": "^4.21.1",
+    "browserify": "^17.0.1"
+  }
+}
